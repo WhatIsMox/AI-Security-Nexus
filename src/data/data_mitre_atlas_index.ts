@@ -11,12 +11,12 @@ export interface MitreAtlasIndexEntry {
 }
 
 export const MITRE_ATLAS_SUMMARY = {
-  "version": "2026.10",
-  "lastUpdated": "2026-10-28",
+  "version": "2026.11",
+  "lastUpdated": "2026-11-27",
   "totalTactics": 16,
-  "totalTechniques": 221,
-  "totalSubtechniques": 92,
-  "totalProcedureExamples": 759,
+  "totalTechniques": 235,
+  "totalSubtechniques": 98,
+  "totalProcedureExamples": 811,
   "totalMitigations": 44
 } as const;
 
@@ -323,7 +323,7 @@ export const MITRE_ATLAS_TECHNIQUE_INDEX: MitreAtlasIndexEntry[] = [
   },
   {
     "id": "AML.T0016.004",
-    "name": "AI Agent Tools",
+    "name": "Agentic AI",
     "tacticName": "Resource Development",
     "isSubtechnique": true
   },
@@ -358,14 +358,20 @@ export const MITRE_ATLAS_TECHNIQUE_INDEX: MitreAtlasIndexEntry[] = [
     "isSubtechnique": true
   },
   {
+    "id": "AML.T0017.004",
+    "name": "Hardware Trojans",
+    "tacticName": "Resource Development",
+    "isSubtechnique": true
+  },
+  {
     "id": "AML.T0018",
-    "name": "Manipulate AI Model",
+    "name": "Manipulate AI Model Artifact",
     "tacticName": "AI Attack Adaptation",
     "isSubtechnique": false
   },
   {
     "id": "AML.T0018.000",
-    "name": "Poison AI Model",
+    "name": "Modify AI Model Weights",
     "tacticName": "AI Attack Adaptation",
     "isSubtechnique": true
   },
@@ -376,14 +382,8 @@ export const MITRE_ATLAS_TECHNIQUE_INDEX: MitreAtlasIndexEntry[] = [
     "isSubtechnique": true
   },
   {
-    "id": "AML.T0018.002",
-    "name": "Embed Malware",
-    "tacticName": "AI Attack Adaptation",
-    "isSubtechnique": true
-  },
-  {
     "id": "AML.T0018.003",
-    "name": "Modify Prompt Construction Logic",
+    "name": "Modify AI Model Input/Output Processing",
     "tacticName": "AI Attack Adaptation",
     "isSubtechnique": true
   },
@@ -695,13 +695,31 @@ export const MITRE_ATLAS_TECHNIQUE_INDEX: MitreAtlasIndexEntry[] = [
   },
   {
     "id": "AML.T0067",
-    "name": "LLM Trusted Output Components Manipulation",
+    "name": "LLM Response Components Manipulation",
     "tacticName": "Defense Evasion",
     "isSubtechnique": false
   },
   {
     "id": "AML.T0067.000",
-    "name": "Citations",
+    "name": "Source Attribution",
+    "tacticName": "Defense Evasion",
+    "isSubtechnique": true
+  },
+  {
+    "id": "AML.T0067.001",
+    "name": "Links",
+    "tacticName": "Defense Evasion",
+    "isSubtechnique": true
+  },
+  {
+    "id": "AML.T0067.002",
+    "name": "Action Summaries",
+    "tacticName": "Defense Evasion",
+    "isSubtechnique": true
+  },
+  {
+    "id": "AML.T0067.003",
+    "name": "Recommended Actions",
     "tacticName": "Defense Evasion",
     "isSubtechnique": true
   },
@@ -773,7 +791,7 @@ export const MITRE_ATLAS_TECHNIQUE_INDEX: MitreAtlasIndexEntry[] = [
   },
   {
     "id": "AML.T0076",
-    "name": "Corrupt AI Model",
+    "name": "Corrupt AI Model Files to Impair Scanning",
     "tacticName": "Defense Evasion",
     "isSubtechnique": false
   },
@@ -1345,6 +1363,72 @@ export const MITRE_ATLAS_TECHNIQUE_INDEX: MitreAtlasIndexEntry[] = [
     "id": "AML.T0145",
     "name": "Poison AI Agent Learning Environment",
     "tacticName": "Persistence",
+    "isSubtechnique": false
+  },
+  {
+    "id": "AML.T0146",
+    "name": "Transform AI Model for Attack Development",
+    "tacticName": "AI Attack Adaptation",
+    "isSubtechnique": false
+  },
+  {
+    "id": "AML.T0147",
+    "name": "Poison AI Model",
+    "tacticName": "AI Attack Adaptation",
+    "isSubtechnique": false
+  },
+  {
+    "id": "AML.T0147.000",
+    "name": "Training on Poisoned Data",
+    "tacticName": "AI Attack Adaptation",
+    "isSubtechnique": true
+  },
+  {
+    "id": "AML.T0147.001",
+    "name": "Training Process Tampering",
+    "tacticName": "AI Attack Adaptation",
+    "isSubtechnique": true
+  },
+  {
+    "id": "AML.T0147.002",
+    "name": "Model Update Poisoning",
+    "tacticName": "AI Attack Adaptation",
+    "isSubtechnique": true
+  },
+  {
+    "id": "AML.T0148",
+    "name": "Embed Malicious Code in AI Artifacts",
+    "tacticName": "AI Attack Adaptation",
+    "isSubtechnique": false
+  },
+  {
+    "id": "AML.T0149",
+    "name": "Manipulate AI Model at Runtime",
+    "tacticName": "AI Attack Adaptation",
+    "isSubtechnique": false
+  },
+  {
+    "id": "AML.T0150",
+    "name": "Analyze AI Side Channels",
+    "tacticName": "Discovery",
+    "isSubtechnique": false
+  },
+  {
+    "id": "AML.T0151",
+    "name": "Induce Hardware Faults",
+    "tacticName": "Impact",
+    "isSubtechnique": false
+  },
+  {
+    "id": "AML.T0152",
+    "name": "Activate Hardware Trojan",
+    "tacticName": "Execution",
+    "isSubtechnique": false
+  },
+  {
+    "id": "AML.T0153",
+    "name": "Collect Data from Accelerator Memory",
+    "tacticName": "Collection",
     "isSubtechnique": false
   }
 ];
